@@ -12,10 +12,17 @@ public class MiniCalc
 
         foreach (var p in parts)
         {
-            p.Trim();
-            sum += int.Parse(p); 
+            var trimmed = p.Trim();
+            if (string.IsNullOrEmpty(trimmed))
+            {
+                count--;
+            }
+            else
+            {
+                sum += int.Parse(p);
+            }
         }
 
-        return sum / count;
+        return (count == 0) ? 0 : (sum / count);
     }
 }
