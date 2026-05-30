@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniCalc.Tests/MiniCalc.Tests.csproj" />
+  <Project Path="MiniCalc/MiniCalc.csproj" />
+</Solution>
